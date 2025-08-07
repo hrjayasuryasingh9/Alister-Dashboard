@@ -25,6 +25,7 @@ const AdminDashboard = () => {
   const [loading, setLoading] = useState(true)
   const API_BASE_URL = import.meta.env.VITE_BACKEND_API_URL;
   const handleLogin = async (email: string, password: string) => {
+    console.log(API_BASE_URL)
 
     try {
       const response = await fetch(`${API_BASE_URL}/users/login`, {
@@ -46,8 +47,10 @@ const AdminDashboard = () => {
   };
 
   const handleLogout = () => {
+    localStorage.removeItem('token');
     setIsAuthenticated(false);
     setSearchTerm('');
+
   };
 
   useEffect(() => {

@@ -25,7 +25,7 @@ const handleSubmit = async (e: React.FormEvent) => {
     <div className="min-h-screen flex items-center justify-center bg-gray-50 px-4">
       <div className="w-full max-w-md bg-white rounded-lg shadow-md border border-gray-200">
         <div className="p-6 text-center border-b border-gray-200">
-          <h1 className="text-2xl font-bold text-gray-900">Alister Admin</h1>
+          <h1 className="text-2xl font-bold text-gray-900">aLister Admin</h1>
           <p className="text-gray-600 mt-2">Sign in to access the admin dashboard</p>
         </div>
         <div className="p-6">
@@ -35,7 +35,7 @@ const handleSubmit = async (e: React.FormEvent) => {
               <input
                 id="email"
                 type="email"
-                placeholder="admin@adstudio.com"
+                placeholder="admin@aLister.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
